@@ -43,4 +43,6 @@ pip install pandas numpy scikit-learn scipy matplotlib notebook
 
 Anggota Kelompok
 Fitri Afrianti, Abdul Rahman, Fionagita Sabir
-Dosen pengampu: Nur Azizah Eka Budiarti, S.Kom., M.Kom. 
+Dosen pengampu: 
+Dewi Fatmarani Surianto, S.Kom., M.Kom.
+Nur Azizah Eka Budiarti, S.Kom., M.Kom. 
